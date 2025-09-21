@@ -1,0 +1,74 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@demoapp.com",
+      "password": "demoapp123",
+      "name": "Admin Userrr",
+      "profilePic": ""
+    },
+    {
+      "id": "b793",
+      "empId": "emp100",
+      "name": "Judy Max",
+      "email": "judy@gmail.com",
+      "status": "1"
+    },
+    {
+      "id": "b4c6",
+      "empId": "emp101",
+      "name": "Alex",
+      "email": "alex@gmail.com",
+      "status": "1"
+    },
+    {
+      "id": "c8cd",
+      "empId": "emp105",
+      "name": "Fahath",
+      "email": "fahath@gmail.com",
+      "status": "0"
+    },
+    {
+      "id": "65d3",
+      "empId": "emp110",
+      "name": "Shinchan",
+      "email": "shinchan@gmail.com",
+      "status": "1"
+    },
+    {
+      "id": "3fef",
+      "empId": "emp106",
+      "name": "Nohara",
+      "email": "nohara@gmail.com",
+      "status": "1"
+    },
+    {
+      "id": "5f1c",
+      "empId": "emp108",
+      "name": "Harry",
+      "email": "harry@gmail.com",
+      "status": "0"
+    },
+    {
+      "id": "bd9e",
+      "empId": "emp111",
+      "name": "Himavali",
+      "email": "himavali@gmail.com",
+      "status": "0"
+    },
+    {
+      "id": "cbd1",
+      "empId": "emp102",
+      "name": "Shiro",
+      "email": "shiro@gmail.com",
+      "status": "1"
+    },
+    {
+      "id": "75fd",
+      "empId": "emp112",
+      "name": "Ashi",
+      "email": "ashi@gmail.com",
+      "status": "1"
+    }
+  ]
+}
